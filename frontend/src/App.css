@@ -1,0 +1,76 @@
+/* center container */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* inputs and textarea */
+.input, .textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* textarea height */
+.textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* buttons */
+.button {
+  background-color: #0078ff;
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.button:hover {
+  background-color: #005fcc;
+}
+
+/* notes list */
+.notes-box {
+  margin-top: 20px;
+  padding-left: 10px;
+  border-left: 3px solid #0078ff;
+}
+
+.note-item {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+/* ----- AI Results Section ----- */
+
+.results {
+  margin-top: 25px;
+  padding-top: 10px;
+  border-top: 2px solid #0078ff;
+}
+
+.result-box {
+  background: #f7f9ff;
+  border: 1px solid #c9d8ff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.result-box p {
+  margin: 6px 0 0 0;
+  line-height: 1.4;
+}
+
+.result-box strong {
+  color: #003b8e;
+}
